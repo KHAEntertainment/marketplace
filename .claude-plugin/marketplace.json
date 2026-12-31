@@ -52,11 +52,11 @@
       "description": "Self-updating Agent Skills framework and harness authoring suite (self-updating-skills, claude-code-authoring, codex-authoring, opencode-authoring) powered by a single-file upkeep.sh runtime for version pin checks, reference freshness, live doc fetching, and SHA-256 frozen owner-policy blocks."
     },
     {
-      "name": "dev-skill",
+      "name": "dev",
       "source": {
         "source": "url",
         "url": "https://github.com/KHAEntertainment/showrunner.git",
-        "ref": "v2.1.4"
+        "ref": "v2.2.0"
       },
       "description": "Turns Claude Code into a Tech Lead running an Issue-to-PR SOP: requirements, worktrees, delegated workers, QA, review, and retro gates."
     },

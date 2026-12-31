@@ -62,17 +62,19 @@ After install: run `/view-limits:setup` to add your keys (it also installs the s
 </details>
 
 <details>
-<summary><b>dev-skill</b>: runs an issue-to-pull-request workflow as your Tech Lead</summary>
+<summary><b>dev</b>: guides work from issue to pull request and helps write READMEs</summary>
 
 <br>
 
-Turns Claude Code into a Tech Lead that takes an issue through to a pull request: requirements, worktrees, delegated workers, QA, review, and a retro.
+Showrunner turns Claude Code into a Tech Lead that clarifies requirements, delegates work in separate worktrees, and coordinates QA, review, and a retrospective. It also includes a skill for writing and updating READMEs.
 
 ```sh
-claude plugin install dev-skill@kha-marketplace
+claude plugin install dev@kha-marketplace
 ```
 
-After install: start a run with `/dev`.
+After install: restart Claude Code. Run `/dev` to start, `/dev plan` to plan only, or `/dev:readme-authoring` to work on a README. On older Claude Code versions or alongside a manual install, use `/dev:dev` for the plugin.
+
+> **Upgrading from `dev-skill` (before 2.2.0)?** Follow the [migration guide](https://github.com/KHAEntertainment/showrunner/blob/v2.2.0/docs/install.md#migrate-to-the-dev-suite) to install `dev@kha-marketplace` with the same scope and enabled state, then uninstall `dev-skill@kha-marketplace` to avoid duplicate `/dev` commands.
 
 </details>
 
@@ -196,7 +198,7 @@ Adding a plugin means a new entry in the same format, under the category that fi
 
 Two entries have sources worth knowing about:
 
-- `dev-skill` builds from the `KHAEntertainment/showrunner` repo.
+- `dev` builds from the `KHAEntertainment/showrunner` repo.
 - `enigma` lives at `plugins/enigma/` in `Clarit-AI/enigma` (git-subdir source type).
 
 ### CI guards this
