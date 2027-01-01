@@ -62,19 +62,19 @@ After install: run `/view-limits:setup` to add your keys (it also installs the s
 </details>
 
 <details>
-<summary><b>dev</b>: guides work from issue to pull request and helps write READMEs</summary>
+<summary><b>dev</b>: guides work from issue to pull request, writes READMEs, and coordinates milestones</summary>
 
 <br>
 
-Showrunner turns Claude Code into a Tech Lead that clarifies requirements, delegates work in separate worktrees, and coordinates QA, review, and a retrospective. It also includes a skill for writing and updating READMEs.
+Showrunner turns Claude Code into a Tech Lead that clarifies requirements, delegates work in separate worktrees, and coordinates QA, review, and a retrospective. It also includes a skill for writing and updating READMEs and the Showrunner multi-milestone coordinator (Traycer 2.0).
 
 ```sh
 claude plugin install dev@kha-marketplace
 ```
 
-After install: restart Claude Code. Run `/dev` to start, `/dev plan` to plan only, or `/dev:readme-authoring` to work on a README. On older Claude Code versions or alongside a manual install, use `/dev:dev` for the plugin.
+After install: restart Claude Code. Run `/dev` to start, `/dev plan` to plan only, `/dev:readme-authoring` to work on a README, or `/dev:showrunner` (alias `/showrunner`) for multi-milestone coordination under Traycer 2.0. On older Claude Code versions or alongside a manual install, use `/dev:dev` for the plugin.
 
-> **Upgrading from `dev-skill` (before 2.2.0)?** Follow the [migration guide](https://github.com/KHAEntertainment/showrunner/blob/v2.2.0/docs/install.md#migrate-to-the-dev-suite) to install `dev@kha-marketplace` with the same scope and enabled state, then uninstall `dev-skill@kha-marketplace` to avoid duplicate `/dev` commands.
+> **Upgrading from `dev-skill` (before 2.2.0)?** Follow the [migration guide](https://github.com/KHAEntertainment/showrunner/blob/main/docs/install.md#migrate-to-the-dev-suite) to install `dev@kha-marketplace` with the same scope and enabled state, then uninstall `dev-skill@kha-marketplace` to avoid duplicate `/dev` commands.
 
 </details>
 
